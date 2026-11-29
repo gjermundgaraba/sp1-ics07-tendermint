@@ -1,8 +1,6 @@
 module github.com/srdtrk/sp1-ics07-tendermint/e2e/v8
 
-go 1.22.2
-
-toolchain go1.22.3
+go 1.24
 
 require (
 	cosmossdk.io/api v0.7.5
@@ -160,7 +158,7 @@ require (
 	github.com/ipfs/go-cid v0.4.1 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
-	github.com/klauspost/compress v1.17.7 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.5 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
